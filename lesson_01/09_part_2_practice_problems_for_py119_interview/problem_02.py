@@ -10,13 +10,14 @@ algorithm:
 - Given lst of integers
 - If lst contains < 5 integers, return None
 - Determine which 5 consecutive integers retuns the smallest sum
-    - For each index and integer in lst
-        - Get the sum of integers at index thru index + 5
-        - Add the sum to sum_
+- Set sum_ to empty list
+    - For each index of length of lst
+        - If the length of slice starting at index 0 is equal to 5
+            - Get the sum of integers at index thru index + 5
+            - Add the sum to sum_
 - Return the minimum sum_
 
- 55
-[55, 2, 6, 5, 1, 2, 9, 3, 5, 100]
+Then convert for loop into list comprehension
 '''
 def minimum_sum(lst):
     if len(lst) < 5:
