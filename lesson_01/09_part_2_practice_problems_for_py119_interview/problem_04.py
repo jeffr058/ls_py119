@@ -17,6 +17,7 @@ Return pair
 '''
 def closest_numbers(lst):
     stored_value = abs(lst[0] - lst[1])
+    pair = (lst[0], lst[1])
 
     for idx, integer in enumerate(lst):
         for num in lst[idx + 1:]:
