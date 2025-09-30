@@ -19,7 +19,7 @@ def repeated_substring(s):
     for index in range(len(s)):
         end = index + 1
         t = s[:end]
-        k = s.count(s[:end])
+        k = s.count(t)
         if s == t * k:
             return (t, k)
 
